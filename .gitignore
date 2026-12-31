@@ -33,3 +33,13 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Node.js and Vite
+node_modules/
+dist/
+.vite/
+*.local
+
+# Environment files
+.env*
+!.env.example
